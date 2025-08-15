@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <link rel="stylesheet" type="text/css" href="Estilos/estilo.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" href="Estilos/minimicrogato.ico" type="image/x-icon">
+        <script src="arquivoJS.js" defer></script>
+       
+    <title>Kitty Cat Café</title>
+    </head>
+            <!-- Aqui acabou o cabeçalho e começa o body -->
+
+    <body>
+            <!-- Logo do negócio mais para não me perder -->
+        <header class = "headerlogo">
+                <a href="index.html">
+                <img alt="Logo" src="Estilos/KittiCatLogo.png" width="200px"/> 
+                </a>            
+
+           
+            <nav> 
+                <ul class="linknavs">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="gatos.html">Gatos</a></li>
+                    <li><a href="cardapio.html">Cardápio</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+
+            </nav> 
+        </header>
+        <!-- Inicio do slide -->
+         <main>
+
+            <div class="conteudoSlide">
+                <div class="todoOsSlides">
+                 
+                    <!-- div dos inputs -->
+                    <input class ="input" type="radio" name="slide" id="slide1" checked>
+                    <input class ="input" type="radio" name="slide" id="slide2">
+                    <input class ="input" type="radio" name="slide" id="slide3">
+
+                    <!-- div das imagens -->
+                    <div class="slides s1">
+                        <img src="Estilos/Slides/1.png" alt="Slide 1">
+                    </div>
+
+                    <div class="slides">
+                        <img src="Estilos/Slides/2.png" alt="Slide 2">
+                    </div>
+
+                     <div class="slides">
+                        <img src="Estilos/Slides/3.png" alt="Slide 3">
+                    </div>
+                    <!-- div das imagens acaba aqui -->
+                </div>
+                <!-- div dos inputs acaba aqui -->
+            </div>
+
+                <!--aqui é a div das labels que são interligadas aos inputs -->
+                <div class="navegacao">
+                   <label class="barra" for="slide1"></label> 
+                   <label class="barra" for="slide2"></label> 
+                   <label class="barra" for="slide3"></label> 
+                </div>
+                 <!--aqui é a div das labels que são interligadas aos inputs que termina aqui -->
+         </main>    
+         <!-- Final do slide -->
+
+        <footer class="footer"> 
+            <div class="footerContainer">
+            <div class="github">
+                <a href="https://github.com/YasminMoraesB">&copy;2025, Feito por YasminMoraesB</a>
+            </div>
+            </div>
+        </footer>
+
+    </body>
+
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<hmtl lang="pt-br">
+    <head>
+        <link rel="stylesheet" type="text/css" href="Estilos/estilo.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="shortcut icon" href="Estilos/minimicrogato.ico" type="image/x-icon">
+        <script src="arquivoJS.js" defer></script>
+       
+    <title>Kitty Cat Café</title>
+    </head>
+            
+
+    <body>
+           
+        <header class = "headerlogo">
+                <a href="index.html">
+                <img alt="Logo" src="Estilos/KittiCatLogo.png" width="200px"/> 
+                </a>            
+
+            
+            <nav> 
+                <ul class="linknavs">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="gatos.html">Gatos</a></li>
+                    <li><a href="cardapio.html">Cardápio</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+
+            </nav> 
+        </header>
+
+        <!--Formulário com JS-->
+        <main>
+         <div class="container-formulario">
+            <div class="formulario">
+                <h2 class="contatoTitulo">Fale com a gente</h2>
+                <form id="contatoForm">
+                <label class="labelFormulario" for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome">
+                <div id="erroNome" class="erro"></div>
+
+                <label class="labelFormulario" for="email">E-mail:</label>
+                <input type="text" id="email" name="email">
+                <div id="erroEmail" class="erro"></div>
+
+                <label class="labelFormulario" for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+                <div id="erroMensagem" class="erro"></div>
+
+                <button class="BotaoEnviar" type="submit">Enviar</button>
+                </form>
+            </div>
+        </div>
+       </main>
+        <!--Fim do formulário-->
+    <!--Footer-->
+    <footer class="footer"> 
+        <div class="footerContainer">
+        <div class="github">
+            <a href="https://github.com/YasminMoraesB">Copyright &copy;2025, Feito por YasminMoraesB</a>
+        </div>
+        </div>
+    </footer>
+    </body>
+
+
+</html>
