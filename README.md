@@ -30,6 +30,6 @@ O objetivo principal é apresentar:
 ## 🐾 Funcionalidades
 - [x] Slide interativo feito em **JavaScript**
 - [x] Exibição do **cardápio**
-- [x] **Formulário de contato** funcional com JavaScript
+- [x] **Formulário de contato** funcional com JavaScript,,
 
 ---
